@@ -166,18 +166,18 @@ COMPATIBILITY
 - Nightmare Mode and Fear the Radio change the Sentinel radio call list too; only one of them can win.
 - If another mod also replaces the whole database root list, the text tables or the camp list, the two overwrite each other.
 [Dead_the_Radio_Illustrated_Overview_EN.pdf](https://github.com/user-attachments/files/36967677/Dead_the_Radio_Illustrated_Overview_EN.pdf)
-<img width="1920" height="1080" alt="12_Gunsmith" src="https://github.com/user-attachments/assets/ca14a186-0119-4de8-a8cb-7b445a01816f" />
-<img width="2560" height="1177" alt="11_Sentinels_Snow" src="https://github.com/user-attachments/assets/00b14d0b-b485-43a7-921f-dd9e1c9383a2" />
-<img width="2560" height="1177" alt="10_Sentinels_City" src="https://github.com/user-attachments/assets/9f86d2b5-77f7-4a40-8ff0-a5ae443dbee9" />
-<img width="2560" height="1177" alt="09_Sentinels_Jungle" src="https://github.com/user-attachments/assets/ebd0f1e0-64f6-4609-a1b6-be64f531db41" />
-<img width="2560" height="1500" alt="08_Sentinels_Overview" src="https://github.com/user-attachments/assets/320d3738-cf3a-4098-a28f-ec552c7dedec" />
-<img width="1920" height="1080" alt="07_Next_Version_Special_Units" src="https://github.com/user-attachments/assets/648fffac-5501-4e52-a139-9132585e736b" />
-<img width="1920" height="1080" alt="06_Icons" src="https://github.com/user-attachments/assets/d3419da5-d998-4822-af20-d6edf6b5af7e" />
-<img width="1920" height="1080" alt="05_Six_Calls" src="https://github.com/user-attachments/assets/d1d06291-e3e6-4531-914f-b7a56d52595c" />
-<img width="1920" height="1080" alt="04_Cloaked_Heavy" src="https://github.com/user-attachments/assets/0551d608-f572-46f8-9f45-0930c9c4b3fc" />
-<img width="1920" height="1080" alt="03_Kamikaze_Drone" src="https://github.com/user-attachments/assets/51734616-4f74-42de-bf38-bb26b1884158" />
-<img width="1920" height="1080" alt="02_Kamikaze_Drone_Operator" src="https://github.com/user-attachments/assets/024ea9d7-9bec-493d-b1c8-f9a5830b8230" />
-<img width="1920" height="1080" alt="01_Cover" src="https://github.com/user-attachments/assets/4630c6f7-007c-467b-a689-f70490250473" />
+<img width="1920" height="1080" alt="01_Cover" src="https://github.com/user-attachments/assets/841b1cb5-c81d-4b25-8853-59ec0c776093" />
+<img width="1920" height="1080" alt="02_Kamikaze_Drone_Operator" src="https://github.com/user-attachments/assets/9be05109-963d-4bc0-8a46-5fbb9436544e" />
+<img width="1920" height="1080" alt="03_Kamikaze_Drone" src="https://github.com/user-attachments/assets/537e3a33-cce9-40a1-9f3d-6ba2c7ed7f52" />
+<img width="1920" height="1080" alt="04_Cloaked_Heavy" src="https://github.com/user-attachments/assets/45bd27c8-f8e4-4450-b2c4-c70018a58fb6" />
+<img width="1920" height="1080" alt="05_Six_Calls" src="https://github.com/user-attachments/assets/c9cd6f79-5ea0-4729-9ad5-6cc8b3603bcc" />
+<img width="1920" height="1080" alt="06_Icons" src="https://github.com/user-attachments/assets/6b2498ff-f826-4666-a786-f3bb6d207a08" />
+<img width="1920" height="1080" alt="07_Next_Version_Special_Units" src="https://github.com/user-attachments/assets/b09163e3-6f34-409b-b764-0bcdb7150536" />
+<img width="2560" height="1500" alt="08_Sentinels_Overview" src="https://github.com/user-attachments/assets/14b800fb-0ad2-4d63-bae1-0a501b05272f" />
+<img width="2560" height="1177" alt="09_Sentinels_Jungle" src="https://github.com/user-attachments/assets/4cb31445-1646-441e-98cc-0c2368dcd582" />
+<img width="2560" height="1177" alt="10_Sentinels_City" src="https://github.com/user-attachments/assets/77da915f-1bca-4128-9cc9-5aaf2d326f81" />
+<img width="2560" height="1177" alt="11_Sentinels_Snow" src="https://github.com/user-attachments/assets/0de01094-7d40-44b4-a82b-9f00ff40efa3" />
+<img width="1920" height="1080" alt="12_Gunsmith" src="https://github.com/user-attachments/assets/b1f172ac-d84d-4247-a8bb-7157ad79fab3" />
 
 
 HONESTLY
